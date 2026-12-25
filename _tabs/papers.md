@@ -1,7 +1,7 @@
 ---
 title: Papers & methods
 icon: fas fa-book-open
-order: 5
+order: 6
 ---
 
 ## How each study did it

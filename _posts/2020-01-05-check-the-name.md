@@ -127,3 +127,7 @@ The queries are partial proteins, the length of the usual PCR fragments. Try the
 > 2. Did any specimen give more than one ITS sequence? How would you tell contamination from variation within one genome?
 > 3. Voucher sequences for four of these same specimens are already in GenBank: OR736218, OR736219, OR736222 and OR736257. Download them and compare with yours. How close are they?
 {: .prompt-question }
+
+## Found something new?
+
+If your specimen matches no named species, see [Registering names]({{ '/names/' | relative_url }}) for how to publish a new one.

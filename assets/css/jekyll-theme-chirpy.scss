@@ -27,8 +27,10 @@ mark {
 .table-wrapper > table tbody tr td {
   white-space: normal;
 }
-.table-wrapper > table tbody tr td:first-child {
-  white-space: nowrap;
+@media (min-width: 768px) {
+  .table-wrapper > table tbody tr td:first-child {
+    white-space: nowrap;
+  }
 }
 
 // "Questions" boxes in lab tutorials: write {: .prompt-question } under a > quote
