@@ -2,17 +2,18 @@
 
 A hands-on workshop on analyzing genome data from fungarium specimens, from raw reads to species trees and gene clusters.
 
-Site: https://myco-bradshaw.github.io/fungal-voucher-museomics/ (live once GitHub Pages is turned on, see below)
+Site: https://myco-bradshaw.github.io/fungal-voucher-museomics/ (live once the steps below are done)
 
 This is a first draft. Please check the text and the numbers before you teach from it.
 
 ## Turn the site on
 
-1. **Settings > General > Danger Zone > Change visibility**: make the repository public. On GitHub's free plan, Pages needs a public repository.
-2. **Settings > Pages > Build and deployment > Source**: choose **GitHub Actions**.
-3. **Actions > Build and Deploy > Run workflow**.
+The repository is public, so two steps are left:
 
-After that, every push to `main` updates the site.
+1. **Settings > Pages > Build and deployment > Source**: choose **GitHub Actions**.
+2. **Actions > Build and Deploy**: run the workflow again.
+
+After that, every push to `main` updates the site, except changes to this file alone.
 
 The setup and barcode lessons download files from the live site, so those commands work only once it's on.
 
