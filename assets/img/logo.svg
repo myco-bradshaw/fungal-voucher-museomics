@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-label="Mushroom on a herbarium label">
+  <rect width="112" height="112" fill="#f3ead7"/>
+  <path d="M46 54c2 12 1 24-3 36h26c-4-12-5-24-3-36z" fill="#fff" stroke="#4a3426" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 56c0-22 16-36 36-36s36 14 36 36c-12 5-60 5-72 0z" fill="#a8662f" stroke="#4a3426" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 58.500v-5M45 59.500v-6M56 60v-6M67 59.500v-6M78 58.500v-5" stroke="#4a3426" stroke-width="2.500" stroke-linecap="round"/>
+</svg>

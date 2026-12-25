@@ -1,0 +1,73 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+// Highlight for placeholders like [Building/room]
+mark {
+  background-color: rgba(255, 196, 0, 0.22);
+  color: inherit;
+  padding: 0 0.2em;
+  border-radius: 3px;
+}
+
+// Let long table cells wrap instead of scrolling sideways
+.table-wrapper > table thead th,
+.table-wrapper > table tbody tr td {
+  white-space: normal;
+}
+.table-wrapper > table tbody tr td:first-child {
+  white-space: nowrap;
+}
+
+// "Questions" boxes in lab tutorials: write {: .prompt-question } under a > quote
+blockquote.prompt-question {
+  background-color: rgba(52, 152, 219, 0.14);
+
+  &::before {
+    content: "\f059";
+    color: #4aa3df;
+    font: var(--fa-font-solid);
+  }
+}
+
+// Workflow strip on the home page
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.75rem;
+
+  a {
+    display: block;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--main-border-color, #ddd);
+    border-radius: 8px;
+    color: inherit !important;
+    text-decoration: none;
+    border-bottom: 1px solid var(--main-border-color, #ddd) !important;
+
+    &:hover { border-color: var(--link-color) !important; }
+  }
+
+  strong { display: block; color: var(--link-color); }
+  span { font-size: 0.9rem; opacity: 0.85; }
+}
+
+figure.chart {
+  margin: 1.5rem 0;
+
+  img { width: 100%; height: auto; background: #fff; border-radius: 6px; }
+  figcaption { font-size: 0.88rem; opacity: 0.8; margin-top: 0.4rem; }
+}

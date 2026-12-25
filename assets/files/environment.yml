@@ -1,0 +1,23 @@
+# Fungal Voucher Museomics: tools for every lesson.
+# mamba env create -f environment.yml
+name: museomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - sra-tools      # download reads
+  - fastqc
+  - multiqc
+  - fastp          # trimming
+  - spades         # metaSPAdes and PathRacer
+  - quast
+  - bwa
+  - samtools
+  - seqkit
+  - itsx           # find ITS in an assembly
+  - blast
+  - hmmer
+  - exonerate      # find genes in fragmented assemblies
+  - mafft
+  - iqtree
+  - aster          # ASTRAL species trees
