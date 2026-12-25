@@ -14,7 +14,7 @@ Every push to `main` rebuilds and publishes the site, which takes a minute or tw
 |---|---|
 | Home page | `index.md` |
 | Lessons | `_posts/` (the dates only set the order) |
-| Setup, data, papers | `_tabs/` |
+| Setup, lab protocol, data, papers | `_tabs/` |
 | Files that participants download | `assets/files/` |
 | Site title, links, author | `_config.yml` |
 

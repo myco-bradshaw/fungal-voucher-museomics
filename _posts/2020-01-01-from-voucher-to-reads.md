@@ -53,6 +53,8 @@ Sampling destroys part of a specimen that can't be replaced, so take as little a
 
 ## Lab choices that change the analysis
 
+For the full steps, see the [lab protocol]({{ '/lab/' | relative_url }}). These are the choices you'll notice later in the data.
+
 **Extraction.** In the *Psilocybe* study, specimens collected after 1950 were extracted with a silica column kit and older ones with phenol-chloroform. The comparison of six protocols at Kew points the same way: methods without a silica column (CTAB and PTB lysis) gave more DNA ([Varga et al. 2025](https://doi.org/10.1111/nph.70472)).
 
 **Library.** Kew's team looked at the fragment-size trace for each extract and skipped the shearing step when only short fragments were left. They found the trace more useful than the DNA integrity number (DIN).

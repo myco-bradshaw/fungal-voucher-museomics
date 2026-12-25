@@ -17,7 +17,7 @@ Fungaria hold hundreds of years of collections, including the type specimens tha
 ## Before you start
 
 - **You need:** basic comfort with a Unix command line, and a computer with at least 4 cores, 16 GB of memory and 60 GB of free disk. A cluster account works too.
-- **You don't need:** museum material or a sequencing budget. All the reads are public.
+- **You don't need:** museum material or a sequencing budget. All the reads are public. When you're ready for your own specimens, use the [lab protocol]({{ '/lab/' | relative_url }}).
 - **Start with [Setup]({{ '/setup/' | relative_url }})**, then read about [the specimens]({{ '/data/' | relative_url }}) you'll be working on.
 
 ## Where the methods come from
